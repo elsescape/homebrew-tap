@@ -1,6 +1,6 @@
 cask "sail" do
-  version "0.6.0"
-  sha256 "5439799c7c989536c567e67a76d794ef44e24b34ac66e9b052df356770bef4f1"
+  version "0.7.0"
+  sha256 "8ec49503963216dd0e610007793d64f11bdf9ca16312d056f76ca36c95679d6a"
 
   url "https://github.com/elsescape/sail/releases/download/v#{version}/Sail-#{version}.dmg"
   name "Sail"
